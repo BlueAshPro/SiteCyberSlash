@@ -4,7 +4,6 @@
 # l'autorisation explicite de leurs robots.
 
 User-agent: *
-Disallow: /vault/
 Allow: /
 
 # Moteurs de recherche classiques
