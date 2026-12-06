@@ -53,6 +53,12 @@ accompagnement à la sécurité numérique.
 
 ## Pages
 
+- [Dépannage informatique à domicile à Rouen](https://cyberslash.fr/pages/depannage-informatique-rouen.html) : 59 € tout compris (déplacement dans la métropole + 1re heure), communes desservies, FAQ.
+- [Guides](https://cyberslash.fr/pages/guides.html) : guides pratiques.
+- [Ordinateur lent](https://cyberslash.fr/pages/ordinateur-lent.html) : 8 causes fréquentes et solutions.
+- [Arnaque au faux support technique](https://cyberslash.fr/pages/arnaque-faux-support-technique.html) : réflexes et démarches si vous avez appelé ou payé.
+- [Fichiers supprimés](https://cyberslash.fr/pages/recuperer-fichiers-supprimes.html) : bons réflexes avant récupération.
+
 - [Accueil](https://cyberslash.fr/) : présentation générale, offres, avis clients, contact.
 - [Professionnels](https://cyberslash.fr/pages/professionnels.html) : offre entreprises, déroulé d'une mission, limites annoncées.
 - [Cabinets médicaux et paramédicaux](https://cyberslash.fr/pages/cabinet-medical.html) : données de santé, article 9 du RGPD, comptes nominatifs, traçabilité des accès.
