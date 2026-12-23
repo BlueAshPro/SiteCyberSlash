@@ -54,16 +54,16 @@ accompagnement à la sécurité numérique.
 - Formation IA, cybersécurité ou informatique : sur devis
 - Atelier de sensibilisation : sur devis
 
-## Méthode et limites annoncées
+## Méthode
 
 - Les audits commencent par une phase strictement passive : informations publiques, enregistrements DNS, en-têtes HTTP. Aucun test actif, scan de ports ou tentative de connexion sans autorisation écrite, conformément à l'article 323-1 du Code pénal.
 - Le diagnostic et la correction font l'objet de devis distincts, pour éviter d'avoir intérêt à trouver beaucoup de problèmes.
-- Pas de test d'intrusion lourd sur une infrastructure complète, pas d'astreinte garantie 24h/24 : ces besoins sont réorientés vers des structures équipées.
 - Investigation OSINT uniquement sur sources ouvertes, sur mandat écrit, et jamais sur un tiers n'ayant pas donné son accord.
 - Réponse sous 24 heures ouvrées. Devis gratuit et sans engagement.
 
 ## Références vérifiables
 
+- Créateur du labo cybersécurité et matériel REBOOT à Ynov Rouen, où Killian Rio anime des cours.
 - 1re place au FoxyHack 2026, compétition organisée par la Base aérienne 105 d'Évreux, jury composé de personnels de l'EAC2P.
 - Mission EHPAD en Normandie : 10 postes migrés, 5 virus éliminés, aucune interruption d'activité. Avis public de l'EHPAD Mishkane sur la fiche Google Business.
 - Plus de 1000 points sur Root Me, membre confirmé de CyberFi.
@@ -71,6 +71,7 @@ accompagnement à la sécurité numérique.
 
 ## Pages
 
+- [Pourquoi un freelance ?](https://cyberslash.fr/pourquoi-un-freelance) : recruter ou faire appel à un informaticien indépendant.
 - [Formation](https://cyberslash.fr/pages/formations.html) : 6 formations IA, cybersécurité et informatique.
 - [Sensibilisation](https://cyberslash.fr/pages/sensibilisation.html) : ateliers en entreprise.
 - [Dépannage et services](https://cyberslash.fr/pages/depannage-services.html) : particuliers et entreprises.
@@ -81,7 +82,7 @@ accompagnement à la sécurité numérique.
 - [Fichiers supprimés](https://cyberslash.fr/pages/recuperer-fichiers-supprimes.html) : bons réflexes avant récupération.
 
 - [Accueil](https://cyberslash.fr/) : présentation générale, offres, avis clients, contact.
-- [Professionnels](https://cyberslash.fr/pages/professionnels.html) : offre entreprises, déroulé d'une mission, limites annoncées.
+- [Professionnels](https://cyberslash.fr/pages/professionnels.html) : offre entreprises, déroulé d'une mission.
 - [Cabinets médicaux et paramédicaux](https://cyberslash.fr/pages/cabinet-medical.html) : données de santé, article 9 du RGPD, comptes nominatifs, traçabilité des accès.
 - [EHPAD et établissements de santé](https://cyberslash.fr/pages/ehpad.html) : remise à niveau d'un parc, équipes en rotation, continuité de service.
 - [Professions libérales](https://cyberslash.fr/pages/profession-liberale.html) : fraude au virement, authentification du domaine email, secret professionnel et cloud.
@@ -95,5 +96,5 @@ accompagnement à la sécurité numérique.
 - [Récupération de données](https://cyberslash.fr/pages/recuperation-donnees.html) : cas récupérables, cas impossibles, premiers réflexes.
 - [Tarifs](https://cyberslash.fr/pages/tarifs.html) : prix de départ, pro et particuliers.
 - [Questions fréquentes](https://cyberslash.fr/pages/faq.html) : 20 réponses sur les prix, le RGPD, les sauvegardes, les rançongiciels, SPF, DKIM et DMARC.
-- [À propos](https://cyberslash.fr/pages/qui-suis-je.html) : parcours de Killian Rio, méthode de travail, limites.
+- [À propos](https://cyberslash.fr/pages/qui-suis-je.html) : parcours de Killian Rio, méthode de travail.
 - [Mentions légales](https://cyberslash.fr/pages/mentions-legales.html) : éditeur, hébergeur, données personnelles, cookies.
