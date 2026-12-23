@@ -45,7 +45,7 @@ if ('IntersectionObserver' in window) {
         obs.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.15 });
+  }, { threshold: 0.05 });
   revealEls.forEach(el => obs.observe(el));
 } else {
   revealEls.forEach(el => el.classList.add('is-visible'));
@@ -85,14 +85,31 @@ if (!reduceMotion) {
   });
 }
 
-document.querySelectorAll('a[href*="#pro"], a[href*="#particuliers"]').forEach(a => {
-  a.addEventListener('click', () => {
-    const select = document.getElementById('sujet');
-    if (!select) return;
-    const target = a.getAttribute('href');
-    if (target.indexOf('#pro') !== -1) select.value = 'pro-securite';
-    if (target.indexOf('#particuliers') !== -1) select.value = 'particulier-diagnostic';
-  });
+// liens « #contact-formation », « #contact-depannage »... : le bon sujet est deja choisi
+function presetSubject(){
+  const select = document.getElementById('sujet');
+  const wanted = (window.location.hash.match(/^#contact-([a-z]+)$/) || [])[1];
+  if (select && wanted && select.querySelector('option[value="' + wanted + '"]')) select.value = wanted;
+}
+window.addEventListener('hashchange', presetSubject);
+presetSubject();
+
+// la barre d'appel mobile s'efface devant le formulaire
+const callbar = document.getElementById('callbar');
+const contactSection = document.getElementById('contact');
+if (callbar && contactSection && 'IntersectionObserver' in window) {
+  new IntersectionObserver((entries) => {
+    callbar.classList.toggle('is-off', entries[0].isIntersecting);
+  }, { threshold: 0.05 }).observe(contactSection);
+}
+
+// Echap referme le menu mobile
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && navLinks && navLinks.classList.contains('open')) {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.focus();
+  }
 });
 
 // retour en arrière intelligent (pas de redémarrage en haut de page)

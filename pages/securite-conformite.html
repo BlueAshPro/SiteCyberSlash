@@ -132,14 +132,6 @@
       "priceCurrency": "EUR",
       "availability": "https://schema.org/InStock",
       "valueAddedTaxIncluded": false
-    },
-    {
-      "@type": "Offer",
-      "name": "Sensibilisation des équipes, session de 2 heures",
-      "price": "250",
-      "priceCurrency": "EUR",
-      "availability": "https://schema.org/InStock",
-      "valueAddedTaxIncluded": false
     }
   ]
 }
@@ -153,16 +145,14 @@
 <header>
   <div class="nav">
     <a class="logo" href="../index.html"><svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V5l8-3z"/><line x1="7" y1="16" x2="16" y2="7"/></svg>CyberSlash</a>
-    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
-    <nav class="nav-links" id="navLinks">
-      <a href="../pages/professionnels.html">Pro</a>
-      <a href="../pages/particuliers.html">Particuliers</a>
-      <a href="../pages/tarifs.html">Tarifs</a>
-      <a href="../pages/faq.html">FAQ</a>
-      <a href="../pages/guides.html">Guides</a>
-      <a href="../pages/qui-suis-je.html">À propos</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">&#9776;</button>
+    <nav class="nav-links" id="navLinks" aria-label="Menu principal">
+      <a href="../pages/qui-suis-je.html">Qui suis-je</a>
+      <a href="../pages/formations.html">Formation</a>
+      <a href="../pages/sensibilisation.html">Sensibilisation</a>
+      <a href="../pages/depannage-services.html" aria-current="true">Dépannage &amp; services</a>
       <a href="tel:+33768677371" class="nav-phone">07 68 67 73 71</a>
-      <a href="../index.html#contact" class="btn btn-primary nav-cta">Contact</a>
+      <a href="../index.html#contact" class="btn btn-primary nav-cta">Me contacter</a>
     </nav>
   </div>
 </header>
@@ -213,13 +203,7 @@
       <p>Pas un dossier de 40 pages inutilisable, mais les quatre livrables qui vous mettent en règle sur l'essentiel : registre des traitements, information des personnes et politique de confidentialité, bannière cookies réellement conforme avec un refus aussi simple que l'acceptation, et procédure écrite en cas de violation de données, avec le circuit de notification à la CNIL sous 72 heures.</p>
 
       <h2>Sensibilisation des équipes</h2>
-      <p>La majorité des incidents commencent par une action humaine, pas par une faille technique. Les sessions durent deux heures, sur site ou à distance, et s'appuient sur des exemples réels reçus par des structures comparables à la vôtre.</p>
-      <ul>
-        <li>Reconnaître un email ou un SMS frauduleux, avec des cas concrets du secteur</li>
-        <li>La fraude au virement et à l'usurpation d'identité du dirigeant</li>
-        <li>Mots de passe, gestionnaire de mots de passe et double authentification</li>
-        <li>Les réflexes des dix premières minutes en cas d'incident suspecté</li>
-      </ul>
+      <p>La majorité des incidents commencent par une action humaine, pas par une faille technique. Les ateliers font vivre l'attaque à vos équipes, dans un cadre écrit et sans danger. <a href="../pages/sensibilisation.html">Découvrir les ateliers de sensibilisation</a>, ou <a href="../pages/formations.html">les formations</a> pour aller plus loin.</p>
     </div>
   </section>
 
@@ -229,7 +213,7 @@
         <div class="fact"><dt>Audit de sécurité web</dt><dd>à partir de 690 €</dd></div>
         <div class="fact"><dt>Durcissement de l'environnement de travail</dt><dd>à partir de 590 €</dd></div>
         <div class="fact"><dt>Conformité RGPD de base</dt><dd>à partir de 690 €</dd></div>
-        <div class="fact"><dt>Sensibilisation des équipes</dt><dd>250 € la session de 2 heures, jusqu'à 15 personnes</dd></div>
+        <div class="fact"><dt>Sensibilisation des équipes</dt><dd>sur devis, <a href="../pages/sensibilisation.html">voir les ateliers</a></dd></div>
         <div class="fact"><dt>Méthodologie</dt><dd>OWASP Top 10, outil interne couvrant 16 catégories de contrôle</dd></div>
         <div class="fact"><dt>Cadre légal</dt><dd>phase passive uniquement, tests actifs sur autorisation écrite</dd></div>
       </dl>
@@ -261,33 +245,42 @@
   </section>
 </main>
 
+<div class="callbar" id="callbar"><a class="btn btn-ghost" href="tel:+33768677371">Appeler</a><a class="btn btn-primary" href="../index.html#contact">Devis gratuit</a></div>
+
 <footer>
   <div class="wrap footer-cols">
     <div class="footer-col">
       <span class="footer-brand"><svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V5l8-3z"/><line x1="7" y1="16" x2="16" y2="7"/></svg>CyberSlash</span>
-      <p class="footer-desc">Cybersécurité, maintenance informatique et création de sites web en Normandie. Entreprise individuelle Killian Rio.</p>
+      <p class="footer-desc">Formation, sensibilisation à la cybersécurité, dépannage informatique et sites web en Normandie. Entreprise individuelle Killian Rio.</p>
       <a class="footer-tel" href="tel:+33768677371">07 68 67 73 71</a>
     </div>
     <div class="footer-col">
-      <span class="footer-head">Professionnels</span>
-      <a href="../pages/cabinet-medical.html">Cabinets médicaux et paramédicaux</a>
-      <a href="../pages/ehpad.html">EHPAD et établissements de santé</a>
-      <a href="../pages/profession-liberale.html">Professions libérales</a>
-      <a href="../pages/commerce-artisan.html">Commerces, artisans et TPE</a>
+      <span class="footer-head">Services</span>
+      <a href="../pages/formations.html">Formation</a>
+      <a href="../pages/sensibilisation.html">Sensibilisation</a>
+      <a href="../pages/depannage-services.html">Dépannage et services</a>
+      <a href="../pages/tarifs.html">Tarifs</a>
     </div>
     <div class="footer-col">
       <span class="footer-head">Particuliers</span>
+      <a href="../pages/particuliers.html">Offre particuliers</a>
+      <a href="../pages/depannage-informatique-rouen.html">Dépannage à domicile à Rouen</a>
       <a href="../pages/reparation-ordinateur.html">Réparation d'ordinateur</a>
       <a href="../pages/recuperation-donnees.html">Récupération de données</a>
-      <a href="../pages/depannage-informatique-rouen.html">Dépannage à domicile à Rouen</a>
-      <a href="../pages/presence-web.html">Création de site personnel</a>
+    </div>
+    <div class="footer-col">
+      <span class="footer-head">Professionnels</span>
+      <a href="../pages/professionnels.html">Offre professionnels</a>
+      <a href="../pages/cabinet-medical.html">Cabinets médicaux</a>
+      <a href="../pages/ehpad.html">EHPAD et santé</a>
+      <a href="../pages/profession-liberale.html">Professions libérales</a>
+      <a href="../pages/commerce-artisan.html">Commerces et artisans</a>
     </div>
     <div class="footer-col">
       <span class="footer-head">CyberSlash</span>
-      <a href="../pages/tarifs.html">Tarifs</a>
-      <a href="../pages/faq.html">Questions fréquentes</a>
+      <a href="../pages/qui-suis-je.html">Qui suis-je</a>
       <a href="../pages/guides.html">Guides pratiques</a>
-      <a href="../pages/qui-suis-je.html">À propos</a>
+      <a href="../pages/faq.html">Questions fréquentes</a>
       <a href="../pages/mentions-legales.html">Mentions légales</a>
     </div>
   </div>

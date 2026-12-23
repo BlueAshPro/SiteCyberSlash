@@ -1,7 +1,7 @@
 # CyberSlash
 
-> Cybersécurité, maintenance informatique, dépannage et création de sites web en
-> Normandie. Entreprise individuelle de Killian Rio, basée près de Rouen.
+> Formation, sensibilisation à la cybersécurité, dépannage informatique,
+> maintenance et création de sites web en Normandie. Entreprise individuelle de Killian Rio, basée près de Rouen.
 > Interventions sur site à Rouen, Caen, Le Havre, Évreux et dans toute la
 > Normandie ; prestations à distance partout en France.
 
@@ -19,13 +19,28 @@ experts-comptables), commerces, artisans et TPE.
 Particuliers : réparation d'ordinateur, récupération de données, site personnel,
 accompagnement à la sécurité numérique.
 
+## Formations
+
+- Bien démarrer avec l'IA au travail (Débutant, 1 jour) : Comprendre ce que l'IA sait faire, lui poser les bonnes questions et l'utiliser sur vos vraies tâches.
+- Créer ses assistants et automatiser ses tâches (Intermédiaire, 2 jours) : Passer de la simple conversation à de vrais outils : un assistant à votre main et une tâche automatisée, sous contrôle humain.
+- Les bons réflexes au quotidien (Tous publics, 1 jour) : Reconnaître une arnaque, protéger ses comptes et réagir dans les premières minutes d'un incident.
+- La PME face à une cyberattaque (Dirigeants, 1 jour) : Repérer vos points faibles, fixer vos priorités avec un petit budget et vous entraîner à une crise.
+- À l'aise avec son ordinateur (Débutant, 1 jour) : Retrouver ses fichiers, envoyer un e-mail, chercher sur internet : les gestes de base, à votre rythme.
+- Devenir le référent numérique de l'équipe (Intermédiaire, 1 jour) : Organiser les fichiers partagés, régler les pannes courantes et accompagner ses collègues.
+
+## Ateliers de sensibilisation
+
+- Le Cyber Tour : QR code piégé, faux wifi et portrait numérique d'un volontaire. Mandat écrit de la direction et accord écrit du volontaire obligatoires.
+- Dans la peau de l'attaquant : comment une IA peut être détournée pour manipuler.
+
 ## Tarifs de référence (prix finaux, sans TVA)
 
 - Audit de sécurité d'un site web : à partir de 690 €
 - Durcissement de l'environnement de travail (Microsoft 365, Google Workspace) : à partir de 590 €
 - Configuration des emails professionnels SPF, DKIM et DMARC : 190 €
 - Mise en conformité RGPD de base : à partir de 690 €
-- Sensibilisation des équipes, session de 2 heures jusqu'à 15 personnes : 250 €
+- Formations IA, cybersécurité et informatique (1 à 2 jours) : sur devis, prix par session
+- Ateliers de sensibilisation à la cybersécurité : sur devis, forfait par intervention
 - Accompagnement mensuel du parc informatique : 29 € par poste et par mois (minimum 90 €), formule Sérénité à 49 € par poste et par mois (minimum 190 €), sans engagement de durée
 - Intervention ponctuelle pour les professionnels : 75 € l'heure, déplacement inclus en Seine-Maritime
 - Mise en place de sauvegardes automatisées et testées : à partir de 250 €
@@ -53,6 +68,9 @@ accompagnement à la sécurité numérique.
 
 ## Pages
 
+- [Formation](https://cyberslash.fr/pages/formations.html) : 6 formations IA, cybersécurité et informatique.
+- [Sensibilisation](https://cyberslash.fr/pages/sensibilisation.html) : ateliers en entreprise.
+- [Dépannage et services](https://cyberslash.fr/pages/depannage-services.html) : particuliers et entreprises.
 - [Dépannage informatique à domicile à Rouen](https://cyberslash.fr/pages/depannage-informatique-rouen.html) : 59 € tout compris (déplacement dans la métropole + 1re heure), communes desservies, FAQ.
 - [Guides](https://cyberslash.fr/pages/guides.html) : guides pratiques.
 - [Ordinateur lent](https://cyberslash.fr/pages/ordinateur-lent.html) : 8 causes fréquentes et solutions.
