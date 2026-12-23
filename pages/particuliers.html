@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dépannage informatique à domicile en Normandie | CyberSlash</title>
-<meta name="description" content="Réparation d'ordinateur, suppression de virus, récupération de données et création de site personnel à Rouen et en Normandie. Dépannage à domicile 59 € déplacement inclus, tarifs affichés.">
+<meta name="description" content="Réparation d'ordinateur, suppression de virus, récupération de données et création de site personnel à Rouen et en Normandie. Dépannage à domicile à partir de 59 €, déplacement inclus.">
 <link rel="canonical" href="https://cyberslash.fr/pages/particuliers.html">
 <meta name="author" content="Killian Rio">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -24,13 +24,13 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://cyberslash.fr/pages/particuliers.html">
 <meta property="og:title" content="Dépannage informatique à domicile en Normandie | CyberSlash">
-<meta property="og:description" content="Réparation d'ordinateur, suppression de virus, récupération de données et création de site personnel à Rouen et en Normandie. Dépannage à domicile 59 € déplacement inclus, tarifs affichés.">
+<meta property="og:description" content="Réparation d'ordinateur, suppression de virus, récupération de données et création de site personnel à Rouen et en Normandie. Dépannage à domicile à partir de 59 €, déplacement inclus.">
 <meta property="og:image" content="https://cyberslash.fr/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dépannage informatique à domicile en Normandie | CyberSlash">
-<meta name="twitter:description" content="Réparation d'ordinateur, suppression de virus, récupération de données et création de site personnel à Rouen et en Normandie. Dépannage à domicile 59 € déplacement inclus, tarifs affichés.">
+<meta name="twitter:description" content="Réparation d'ordinateur, suppression de virus, récupération de données et création de site personnel à Rouen et en Normandie. Dépannage à domicile à partir de 59 €, déplacement inclus.">
 <meta name="twitter:image" content="https://cyberslash.fr/assets/og-image.png">
 <noscript><style>
 .reveal{opacity:1 !important; transform:none !important;}
@@ -109,35 +109,43 @@
   "offers": [
     {
       "@type": "Offer",
+      "availability": "https://schema.org/InStock",
       "name": "Nettoyage et suppression de virus",
-      "price": "59",
-      "priceCurrency": "EUR",
-      "availability": "https://schema.org/InStock",
-      "valueAddedTaxIncluded": false
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "59",
+        "priceCurrency": "EUR"
+      }
     },
     {
       "@type": "Offer",
+      "availability": "https://schema.org/InStock",
       "name": "Réinstallation complète avec sauvegarde",
-      "price": "89",
-      "priceCurrency": "EUR",
-      "availability": "https://schema.org/InStock",
-      "valueAddedTaxIncluded": false
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "89",
+        "priceCurrency": "EUR"
+      }
     },
     {
       "@type": "Offer",
+      "availability": "https://schema.org/InStock",
       "name": "Récupération de données",
-      "price": "119",
-      "priceCurrency": "EUR",
-      "availability": "https://schema.org/InStock",
-      "valueAddedTaxIncluded": false
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "119",
+        "priceCurrency": "EUR"
+      }
     },
     {
       "@type": "Offer",
-      "name": "Accompagnement à la sécurité numérique, 1 heure",
-      "price": "59",
-      "priceCurrency": "EUR",
       "availability": "https://schema.org/InStock",
-      "valueAddedTaxIncluded": false
+      "name": "Accompagnement à la sécurité numérique",
+      "priceSpecification": {
+        "@type": "PriceSpecification",
+        "minPrice": "59",
+        "priceCurrency": "EUR"
+      }
     }
   ]
 }
@@ -150,7 +158,7 @@
 
 <header>
   <div class="nav">
-    <a class="logo" href="../index.html"><svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V5l8-3z"/><line x1="7" y1="16" x2="16" y2="7"/></svg>CyberSlash</a>
+    <a class="logo" href="../index.html"><img class="logo-mark" src="../assets/logo-mark.png" width="159" height="160" alt="">CyberSlash</a>
     <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">&#9776;</button>
     <nav class="nav-links" id="navLinks" aria-label="Menu principal">
       <a href="../pages/qui-suis-je.html">Qui suis-je</a>
@@ -172,7 +180,7 @@
 </ol></nav>
       <p class="eyebrow">Particuliers</p>
       <h1>Dépannage informatique à domicile en Normandie</h1>
-      <p class="lead">Ordinateur lent, virus, fichiers perdus, besoin d'un site personnel : un dépannage à domicile à 59 € déplacement compris, un prix annoncé à l'avance et des explications en français.</p>
+      <p class="lead">Ordinateur lent, virus, fichiers perdus, besoin d'un site personnel : un dépannage à domicile à partir de 59 €, un prix annoncé à l'avance et des explications en français.</p>
       <div class="hero-ctas">
         <a href="../index.html#contact" class="btn btn-primary">Demander un devis</a>
         <a href="tel:+33768677371" class="btn btn-ghost">07 68 67 73 71</a>
@@ -193,29 +201,27 @@
   <section class="section-light section-pad">
     <div class="wrap prose reveal">
       <h2>Combien ça coûte</h2>
-      <p>59 € tout compris pour un dépannage à domicile : le déplacement et la première heure sont inclus, et vous connaissez le prix avant que je touche à votre machine. Le prix annoncé est le prix payé.</p>
+      <p>Un dépannage à domicile commence à 59 €, déplacement inclus. Vous connaissez le prix exact avant que je touche à votre machine, et c'est celui que vous payez.</p>
       <div class="rate-table">
         <table>
           <caption>Tarifs particuliers, TVA non applicable (article 293 B du CGI)</caption>
           <thead><tr><th scope="col">Prestation</th><th scope="col">Tarif</th></tr></thead>
           <tbody>
-            <tr><td>Dépannage express à domicile, déplacement et 1re heure inclus</td><td>59 €</td></tr>
-            <tr><td>Heure supplémentaire</td><td>40 €</td></tr>
-            <tr><td>Diagnostic seul à domicile, déduit si vous acceptez la réparation</td><td>29 €</td></tr>
+            <tr><td>Dépannage à domicile, déplacement inclus</td><td>à partir de 59 €</td></tr>
             <tr><td>Diagnostic en dépôt ou à distance</td><td>Gratuit</td></tr>
-            <tr><td>Nettoyage, suppression de virus, remise en état logicielle</td><td>59 €</td></tr>
-            <tr><td>Réinstallation complète avec sauvegarde des données</td><td>89 €</td></tr>
-            <tr><td>Remplacement d'un composant (SSD, RAM, batterie)</td><td>59 € + pièce</td></tr>
+            <tr><td>Nettoyage, suppression de virus, remise en état logicielle</td><td>à partir de 59 €</td></tr>
+            <tr><td>Réinstallation complète avec sauvegarde des données</td><td>à partir de 89 €</td></tr>
+            <tr><td>Remplacement d'un composant (SSD, RAM, batterie)</td><td>à partir de 59 €, hors pièce</td></tr>
             <tr><td>Récupération de données</td><td>à partir de 119 €</td></tr>
             <tr><td>Déplacement à Rouen et dans la métropole (25 km)</td><td>Inclus</td></tr>
-            <tr><td>Accompagnement à la sécurité numérique, 1 heure à domicile</td><td>59 €</td></tr>
+            <tr><td>Accompagnement à la sécurité numérique</td><td>à partir de 59 €</td></tr>
             <tr><td>Site personnel (portfolio, blog, petite vitrine)</td><td>à partir de 590 €</td></tr>
           </tbody>
         </table>
       </div>
       <p class="muted" style="font-size:.9rem;">Aucune récupération de données n'est facturée si aucun fichier n'est récupéré.</p>
 
-      <p><a class="more-link" href="../pages/depannage-informatique-rouen.html">Dépannage informatique à domicile à Rouen : 59 € tout compris</a></p>
+      <p><a class="more-link" href="../pages/depannage-informatique-rouen.html">Dépannage informatique à domicile à Rouen, à partir de 59 €</a></p>
 
       <h2>Les pannes que je vois le plus souvent</h2>
       <ul>
@@ -237,7 +243,7 @@
     <div class="wrap prose">
       <div class="qa-block reveal">
         <h2>Questions fréquentes</h2>
-        <details class="qa"><summary>Vous déplacez-vous à domicile ?</summary><div class="qa-body"><p>Oui, à Rouen et dans toute la métropole (rayon de 25 km), sans frais de déplacement : il est inclus dans le dépannage express à 59 €. Au delà, nous regardons ensemble si le dépôt de la machine ou l'assistance à distance est plus logique.</p></div></details>
+        <details class="qa"><summary>Vous déplacez-vous à domicile ?</summary><div class="qa-body"><p>Oui, à Rouen et dans toute la métropole (rayon de 25 km), sans frais de déplacement : il est inclus. Au-delà, nous regardons ensemble si le dépôt de la machine ou l'assistance à distance est plus logique.</p></div></details>
         <details class="qa"><summary>Combien de temps prend une réparation ?</summary><div class="qa-body"><p>Un nettoyage ou une suppression de virus se fait généralement dans la journée. Une réinstallation avec sauvegarde demande 24 à 48 heures. Une récupération de données dépend de l'état du support.</p></div></details>
         <details class="qa"><summary>Mes données personnelles restent-elles privées ?</summary><div class="qa-body"><p>Oui. Je n'ouvre aucun fichier personnel sauf nécessité technique explicite, rien n'est copié sans votre accord et rien n'est conservé après l'intervention.</p></div></details>
         <p class="muted" style="margin-top:1rem;"><a class="more-link" href="../pages/faq.html">Voir toutes les questions fréquentes</a></p>
@@ -260,7 +266,7 @@
 <footer>
   <div class="wrap footer-cols">
     <div class="footer-col">
-      <span class="footer-brand"><svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V5l8-3z"/><line x1="7" y1="16" x2="16" y2="7"/></svg>CyberSlash</span>
+      <span class="footer-brand"><img class="logo-mark" src="../assets/logo-mark.png" width="159" height="160" alt="">CyberSlash</span>
       <p class="footer-desc">Formation, sensibilisation à la cybersécurité, dépannage informatique et sites web en Normandie. Entreprise individuelle Killian Rio.</p>
       <a class="footer-tel" href="tel:+33768677371">07 68 67 73 71</a>
     </div>

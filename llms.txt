@@ -30,26 +30,29 @@ accompagnement à la sécurité numérique.
 
 ## Ateliers de sensibilisation
 
-- Le Cyber Tour : QR code piégé, faux wifi et portrait numérique d'un volontaire. Mandat écrit de la direction et accord écrit du volontaire obligatoires.
-- Dans la peau de l'attaquant : comment une IA peut être détournée pour manipuler.
+- Le Cyber Tour (une demi-journée, jusqu'à 15 personnes) : QR code piégé, faux wifi et portrait numérique d'un volontaire. Mandat écrit de la direction et accord écrit du volontaire obligatoires.
+- Dans la peau de l'attaquant (3 heures, jusqu'à 15 personnes) : les participants essaient de détourner une IA de test. Pour les équipes qui utilisent déjà l'IA.
 
-## Tarifs de référence (prix finaux, sans TVA)
+## Prix de départ (prix finaux, sans TVA ; prix exact sur devis gratuit)
 
+- Dépannage à domicile : à partir de 59 €
+- Réinstallation avec sauvegarde de vos données : à partir de 89 €
+- Remplacement d'une pièce : à partir de 59 €, hors pièce
+- Récupération de données : à partir de 119 €
+- Site personnel : à partir de 590 €
+- Maintenance du parc informatique : à partir de 90 € par mois
+- Intervention ponctuelle : à partir de 75 €
+- Mise en place de sauvegardes : à partir de 250 €
 - Audit de sécurité d'un site web : à partir de 690 €
-- Durcissement de l'environnement de travail (Microsoft 365, Google Workspace) : à partir de 590 €
-- Configuration des emails professionnels SPF, DKIM et DMARC : 190 €
+- Sécurisation des comptes et des outils : à partir de 590 €
+- E-mails professionnels mieux protégés : à partir de 190 €
 - Mise en conformité RGPD de base : à partir de 690 €
-- Formations IA, cybersécurité et informatique (1 à 2 jours) : sur devis, prix par session
-- Ateliers de sensibilisation à la cybersécurité : sur devis, forfait par intervention
-- Accompagnement mensuel du parc informatique : 29 € par poste et par mois (minimum 90 €), formule Sérénité à 49 € par poste et par mois (minimum 190 €), sans engagement de durée
-- Intervention ponctuelle pour les professionnels : 75 € l'heure, déplacement inclus en Seine-Maritime
-- Mise en place de sauvegardes automatisées et testées : à partir de 250 €
-- Site vitrine sur mesure : 990 € livré seul, 1 590 € clé en main puis 69 €/mois tout inclus
-- Site avec back-office modifiable sans code : à partir de 4 500 €
-- Dépannage informatique à domicile pour particuliers : 59 € tout compris (déplacement à Rouen et dans la métropole + 1re heure), heure supplémentaire 40 €
-- Réparation d'ordinateur : réinstallation avec sauvegarde 89 €, remplacement de composant 59 € hors pièce, diagnostic gratuit en dépôt ou 29 € à domicile (déduit si réparation)
-- Récupération de données : à partir de 119 €, non facturée si aucun fichier n'est récupéré
-- Déplacement à domicile : inclus dans un rayon de 25 km autour de Rouen pour les particuliers
+- Investigation OSINT : sur devis
+- Site vitrine : à partir de 990 €
+- Site que vous modifiez vous-même : à partir de 4 500 €
+- Audit et remise à niveau d'un site : à partir de 690 €
+- Formation IA, cybersécurité ou informatique : sur devis
+- Atelier de sensibilisation : sur devis
 
 ## Méthode et limites annoncées
 
@@ -71,7 +74,7 @@ accompagnement à la sécurité numérique.
 - [Formation](https://cyberslash.fr/pages/formations.html) : 6 formations IA, cybersécurité et informatique.
 - [Sensibilisation](https://cyberslash.fr/pages/sensibilisation.html) : ateliers en entreprise.
 - [Dépannage et services](https://cyberslash.fr/pages/depannage-services.html) : particuliers et entreprises.
-- [Dépannage informatique à domicile à Rouen](https://cyberslash.fr/pages/depannage-informatique-rouen.html) : 59 € tout compris (déplacement dans la métropole + 1re heure), communes desservies, FAQ.
+- [Dépannage informatique à domicile à Rouen](https://cyberslash.fr/pages/depannage-informatique-rouen.html) : à partir de 59 €, communes desservies, FAQ.
 - [Guides](https://cyberslash.fr/pages/guides.html) : guides pratiques.
 - [Ordinateur lent](https://cyberslash.fr/pages/ordinateur-lent.html) : 8 causes fréquentes et solutions.
 - [Arnaque au faux support technique](https://cyberslash.fr/pages/arnaque-faux-support-technique.html) : réflexes et démarches si vous avez appelé ou payé.
@@ -87,10 +90,10 @@ accompagnement à la sécurité numérique.
 - [Infrastructure et maintenance](https://cyberslash.fr/pages/infrastructure-maintenance.html) : inventaire, maintenance du parc, sauvegardes 3-2-1 testées.
 - [Présence web](https://cyberslash.fr/pages/presence-web.html) : création de site sur mesure, audit d'un site existant, référencement.
 - [Investigation OSINT](https://cyberslash.fr/pages/osint.html) : cartographie d'exposition numérique, cadre légal et éthique.
-- [Particuliers](https://cyberslash.fr/pages/particuliers.html) : dépannage à domicile, grille tarifaire, pannes courantes.
+- [Particuliers](https://cyberslash.fr/pages/particuliers.html) : dépannage à domicile, prix de départ, pannes courantes.
 - [Réparation d'ordinateur](https://cyberslash.fr/pages/reparation-ordinateur.html) : symptômes et causes réelles, déroulé d'une intervention.
 - [Récupération de données](https://cyberslash.fr/pages/recuperation-donnees.html) : cas récupérables, cas impossibles, premiers réflexes.
-- [Tarifs](https://cyberslash.fr/pages/tarifs.html) : grille complète, pro et particuliers.
+- [Tarifs](https://cyberslash.fr/pages/tarifs.html) : prix de départ, pro et particuliers.
 - [Questions fréquentes](https://cyberslash.fr/pages/faq.html) : 20 réponses sur les prix, le RGPD, les sauvegardes, les rançongiciels, SPF, DKIM et DMARC.
 - [À propos](https://cyberslash.fr/pages/qui-suis-je.html) : parcours de Killian Rio, méthode de travail, limites.
 - [Mentions légales](https://cyberslash.fr/pages/mentions-legales.html) : éditeur, hébergeur, données personnelles, cookies.
